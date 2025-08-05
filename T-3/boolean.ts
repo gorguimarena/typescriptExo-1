@@ -1,0 +1,1 @@
+// c'est un type qui ne peut prendre que deux valeur true or false

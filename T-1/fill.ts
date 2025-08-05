@@ -1,0 +1,1 @@
+const numbers = new Array(9).fill(2); 
